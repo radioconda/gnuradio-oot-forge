@@ -6,11 +6,11 @@ context:
   #   `git_rev`, `base_version`, `date_str`, `build`
   git_url: https://github.com/tapparelj/gr-lora_sdr.git
   git_branch: master
-  git_rev: 862746dd1cf635c9c8a4bfbaa2c3a0ec3a5306c9
+  git_rev: 7a050b892ff0a71d195d87a20d96f60c7625dbd0
   base_version: "0.0.0"
-  date_str: "20260105"
+  date_str: "20261229"
   version: ${{ base_version }}.${{ date_str }}.dev+g${{ git_rev[:7] }}
-  build: "5"
+  build: "0"
 
 package:
   name: ${{ name|lower }}
